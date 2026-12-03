@@ -16,7 +16,7 @@ Pygments>=2.19.2
 beautifulsoup4>=4.14.2
 
 # Configuration
-PyYAML>=6.0.3
+PyYAML>=6.0.4
 
 # Web server (for production deployment)
 gunicorn>=23.0.0
