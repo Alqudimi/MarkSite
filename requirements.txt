@@ -10,7 +10,7 @@ Markdown>=3.9
 python-frontmatter>=1.1.0
 
 # Syntax highlighting
-Pygments>=2.19.2
+Pygments>=2.21.0
 
 # HTML parsing
 beautifulsoup4>=4.14.2
